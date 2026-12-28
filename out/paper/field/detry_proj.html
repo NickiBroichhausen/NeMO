@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en"  >
+<head><script type='text/javascript'>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied', functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted', ad_user_data: 'denied', ad_personalization: 'denied', 'wait_for_update': 500 }); </script>
+<script type='text/javascript' src='https://cdn.cookielaw.org/consent/a8db6e5f-20c8-46f0-86d7-2835a0229013/OtAutoBlock.js' ></script>
+<script src='https://cdn.cookielaw.org/scripttemplates/otSDKStub.js' data-document-language='true' type='text/javascript' charset='UTF-8' data-domain-script='a8db6e5f-20c8-46f0-86d7-2835a0229013'></script>
+<script type='text/javascript'>function OptanonWrapper() { }</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research portal | 6D Pose Estimation of Uncooperative Spacecraft for Proximity Operations: A Neural Radiance Fields Perspective on Data-Driven Methods</title>
+                <!-- Google Tag Manager -->
+            <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+                })(window,document,'script','dataLayer','GTM-T887XC');</script>
+            <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+                })(window,document,'script','dataLayer','GTM-5L8GHS8X');</script>
+            <!-- End Google Tag Manager -->
+
+                    <meta name="description" content="On-orbit servicing and active debris removal missions depend on rendezvous and proximity&amp;nbsp;operations in which a chaser spacecraft must maneuver in close proximity to a target or dock with it. Autonomous operation around an uncooperative target requires monocular vision-based estimation of the target&amp;#39;s 6D pose, i.e., position and orientation, relative to the&amp;nbsp;chaser. Recent data-driven approaches show strong&amp;nbsp;promise but suffer from several limitations that hamper their adoption. First, their scope of application is constrained to perfectly known targets because training hinges on an explicit geometry and&amp;nbsp;appearance model such as a CAD model to produce a&amp;nbsp;synthetic training set. Second, their dependence on synthetic data weakens out-of-domain generalization and creates a risk of performance degradation&amp;nbsp;when models encounter real on-orbit imagery.Third,&amp;nbsp;data-driven methods rely on opaque components, which lower transparency and affect confidence in safety-critical operations.Motivated by these&amp;nbsp;limitations, this thesis addresses three research&amp;nbsp;questions. (i) How can pose estimation be achieved when no explicit target model is available? (ii) How can we move beyond image-wise transforms to strengthen domain generalization? (iii) How can we visualize the target features exploited by pose estimators to understand their decision process and increase&amp;nbsp;confidence? This work adopts a unified perspective based on novel view synthesis through Neural Radiance Fields (NeRFs).Novel view synthesis implements the inverse mapping of pose estimation by rendering an image from a specified camera viewpoint rather than inferring pose&amp;nbsp;from an image. Within this perspective, NeRFs (i)&amp;nbsp;replace explicit target models for dataset creation, (ii) enable appearance-augmented yet geometry-consistent training, and (iii) allow gradient-based inspection of the 3D cues that support pose estimation.This thesis advances vision-based spacecraft pose estimation through three core contributions. First, we introduce a NeRF-based&amp;nbsp;3D reconstruction method tailored to on-orbit imagery through additional degrees of freedom&amp;nbsp;that compensate for illumination variability and&amp;nbsp;pose uncertainty. Second, we develop an image synthesis method that exploits the decoupling of geometry and appearance in NeRFs to generate geometrically consistent images under diverse viewpoints and&amp;nbsp;appearance conditions. This enables the learning&amp;nbsp;of a pose estimation network without requiring access to a target CAD model and improves generalization beyond the training domain.Third, we introduce a visualization technique that learns a NeRF via gradients back-propagated through&amp;nbsp;a pose estimator to reveal the target 3D&amp;nbsp;cues on which the estimator relies. Together, these contributions (i) expand applicability&amp;nbsp;to targets without explicit models, (ii) improve robustness under domain shift at deployment, and (iii) increase transparency to support adoption in future proximity operations.">
+                        <link rel="stylesheet" href="https://stijl.kuleuven.be/bootstrap5/branches/master/css/styles.css">
+                <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+        <link rel="stylesheet" href="https://research.kuleuven.be/portal/vendor/fiitemplate-bs5/css/fii-theme.css">
+            <link rel="stylesheet" type="text/css" href="https://research.kuleuven.be/portal/build/assets/app-d14cbdb0.css"/>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        </head>
+<body class="">
+
+            <nav
+  class="global-header kuleuven noindex hidden-print navbar navbar-expand-lg navbar-dark"
+>
+  <div class="container">
+    <div>
+      <a
+        class="navbar-brand"
+        href="https://www.kuleuven.be/english/"
+        aria-label="Visit the KU Leuven homepage"
+      >
+        <span class="logo-kuleuven" alt="KU Leuven logo"></span>
+      </a>
+    </div>
+    <div>
+      <a
+        class="text-white d-none d-lg-block more"
+        href="https://www.kuleuven.be/english/"
+        >KU Leuven Home</a
+      >
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvas-kuleuven-en"
+        aria-controls="#offcanvas-kuleuven-en"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+    
+    <div class="navbar localheader">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid">
+                <h2 class="mt-2">
+                    <a class="navbar-brand" href="https://research.kuleuven.be/en/researchportal">Research portal</a>
+                </h2>
+                                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                                                            <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="research project"&60=[&quot;Recent&quot;]'>
+                Projects            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="infrastructure"'>
+                Infrastructure            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="research unit"'>
+                Research units            </a>
+        </li>
+                    <li class="nav-item">
+                <a class="nav-link" href="https://research.kuleuven.be/en/portal/about-researchportal" target="_blank">
+                    More information                </a>
+            </li>
+                                                    </ul>
+                    </div>
+                            </div>
+                        <div class="langswitch d-none d-lg-block">
+			<li class="dropdown">
+				<a href="#" id="lang-menu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+					<i class="bi bi-globe"></i>
+					EN
+					<i class="bi bi-chevron-down"></i>
+				</a>
+				<ul class="dropdown-menu" aria-labelledby="lang-menu">
+																	<li>
+							<a
+								href="https://research.kuleuven.be/portal/nl/project/3E230218"
+								class="dropdown-item "
+								data-locale="nl"
+								data-locale-prefix="nl"
+															>
+								Dutch
+							</a>
+						</li>
+																	<li>
+							<a
+								href="https://research.kuleuven.be/portal/en/project/3E230218"
+								class="dropdown-item active"
+								data-locale="en"
+								data-locale-prefix="en"
+								 aria-current="true" 							>
+								English
+							</a>
+						</li>
+									</ul>
+			</li>
+		</div>
+	
+        </nav>
+    </div>
+</div>
+
+    <main>
+                <div class="container">
+                        <!-- Google Tag Manager (noscript) -->
+            <noscript><iframe src=https://www.googletagmanager.com/ns.html?id=GTM-T887XC
+                              height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+            <noscript><iframe src=https://www.googletagmanager.com/ns.html?id=GTM-5L8GHS8X
+                              height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+            <!-- End Google Tag Manager (noscript) -->
+            <h1>6D Pose Estimation of Uncooperative Spacecraft for Proximity Operations: A Neural Radiance Fields Perspective on Data-Driven Methods</h1>
+
+<div class="row">
+    <div class="col-md-8">
+        <div>
+        <div class="card card-primary">
+            <div class="card-block">
+                <div class="row">
+                    <div class="col-md-3 text-tertiary">
+                        <span class="fs-08"><i class="material-icons fs-18 me-1">info</i> Type</span>
+                    </div>
+                    <div class="col-md-9 mb-2">
+                        <div class="overflow-hidden">
+                            <span>Project</span>
+                                                    </div>
+                    </div>
+
+                                            <div class="col-md-3 text-tertiary">
+                            <span class="fs-08"><i class="material-icons fs-18 me-1">code</i> Projectcode</span>
+                        </div>
+                        <div class="col-md-9 mb-2">
+                            <div class="overflow-hidden">
+                                <span>3E230218</span>
+                            </div>
+                        </div>
+                    
+
+                    
+                                            <div class="col-md-3 text-tertiary">
+                            <span class="fs-08"><i class="material-icons fs-18 me-1">calendar_month</i> Period</span>
+                        </div>
+                        <div class="col-md-9 mb-2">
+                            <div class="overflow-hidden">
+                                <span >January 18, 2023 - June 18, 2026</span>
+                            </div>
+                        </div>
+                    
+                                            <div class="col-md-3 text-tertiary">
+    <span class="fs-08"><i class="material-icons fs-18 me-1">vpn_key</i> Key area(s)</span>
+</div>
+<div class="col-md-9 mb-2">
+    <div class="overflow-hidden">
+                    <a class="badge text-bg-primary" href='https://research.kuleuven.be/en/researchportal?27="research project"&60=[&quot;Recent&quot;]&36=[&quot;Manufacturing \u0026 ICT&quot;]'>Manufacturing &amp; ICT</a>
+            </div>
+</div>
+                    
+                                            <div class="col-md-3 text-tertiary">
+    <span class="fs-08"><i class="material-icons fs-18 me-1">sell</i> Discipline(s)</span>
+</div>
+<div class="col-md-9 mb-2">
+    <div class="overflow-hidden">
+                    <span class="badge text-bg-primary">02030104 Astronautical engineering</span>
+                    <span class="badge text-bg-primary">02020603 Computer vision</span>
+                    <span class="badge text-bg-primary">02020606 Pattern recognition and neural networks</span>
+            </div>
+</div>
+                                    </div>
+            </div>
+        </div>
+
+                    <div class="card card-primary">
+                <div class="card-block">
+                    <h2>Project summary</h2>
+                    <div class="text-justify">
+                        <p>On-orbit servicing and active debris removal missions depend on <strong>rendezvous and proximity&nbsp;operations</strong> in which a chaser spacecraft must maneuver in close proximity to a target or dock with it. Autonomous operation around an uncooperative target requires <strong>monocular vision-based estimation of the target&#39;s 6D pose, i.e., position and orientation</strong>, relative to the&nbsp;chaser. Recent data-driven approaches show strong&nbsp;promise but suffer from several limitations that hamper their adoption. First, their scope of application is constrained to perfectly known targets because training hinges on an explicit geometry and&nbsp;appearance model such as a CAD model to produce a&nbsp;synthetic training set. Second, their dependence on synthetic data weakens out-of-domain generalization and creates a risk of performance degradation&nbsp;when models encounter real on-orbit imagery.Third,&nbsp;data-driven methods rely on opaque components, which lower transparency and affect confidence in safety-critical operations.</p><p>Motivated by these&nbsp;limitations, this thesis addresses three research&nbsp;questions. (i) How can pose estimation be achieved when <strong>no explicit target model is available?</strong> (ii) How can we move beyond image-wise transforms to <strong>strengthen domain generalization?</strong> (iii) How can we visualize the target features exploited by pose estimators to <strong>understand their decision process and increase&nbsp;confidence?</strong> This work adopts a unified perspective based on novel view synthesis through <strong>Neural Radiance Fields (NeRFs).</strong>Novel view synthesis implements the inverse mapping of pose estimation by rendering an image from a specified camera viewpoint rather than inferring pose&nbsp;from an image. Within this perspective, NeRFs (i)&nbsp;replace explicit target models for dataset creation, (ii) enable appearance-augmented yet geometry-consistent training, and (iii) allow gradient-based inspection of the 3D cues that support pose estimation.</p><p>This thesis advances vision-based spacecraft pose estimation through three core contributions. First, we introduce a<strong> NeRF-based&nbsp;3D reconstruction method</strong> tailored to on-orbit imagery through additional degrees of freedom&nbsp;that compensate for illumination variability and&nbsp;pose uncertainty. Second, we develop an image synthesis method that exploits the decoupling of geometry and appearance in NeRFs to generate geometrically consistent images under diverse viewpoints and&nbsp;appearance conditions. This enables the learning&nbsp;of a pose estimation network without requiring access to a target CAD model and<strong> improves generalization beyond the training domain</strong>.Third, we introduce a visualization technique that learns a NeRF via gradients back-propagated through&nbsp;a pose estimator to <strong>reveal the target 3D&nbsp;cues on which the estimator relies</strong>. Together, these contributions (i) expand applicability&nbsp;to targets without explicit models, (ii) improve robustness under domain shift at deployment, and (iii) increase transparency to support adoption in future proximity operations.</p>
+                    </div>
+                </div>
+            </div>
+                </div>
+    </div>
+
+    <div class="col-md-4">
+        <div>
+            
+            
+            
+            
+                            <div class="card text-bg-primary">
+                    <div class="card-body">
+                        <h3>PhD researcher</h3>
+                        <div class="ms-2 mb-3">
+                            <div class="d-flex flex-row lh-12">
+                                <div class="me-2">
+                                    <span>
+                                        <i class="material-icons text-tertiary fs-15">account_circle</i>
+                                    </span>
+                                </div>
+                                <div>
+                                    <div>
+                                        <a style="text-decoration: none;" href="https://www.kuleuven.be/wieiswie/en/person/U0161970">Legrand Antoine</a>
+                                        <a class="btn btn-ghost btn-sm px-2 ms-1" title="view in Who's Who" href="https://www.kuleuven.be/wieiswie/en/person/U0161970"><i class="material-icons">person</i></a>
+                                    </div>
+                                                                            <div>
+                                            <span class="fs-08">
+                                                                                            Doctoral Programme in Engineering Science (Leuven)
+                                                                                                            -
+                                                                                                                                                                                            Faculty of Engineering Science
+                                                                                        </span>
+                                        </div>
+                                                                    </div>
+                            </div>
+                        </div>
+                                                    <h5>Defence date</h5>
+                            <span class="ml-4">June 18, 2026</span>
+                                                                            <div class="mt-3">
+                                <a class="btn btn-outline-secondary" target="_blank" href="http://www.kuleuven.be/doctoraatsverdediging/fiches/3E23/3E230218.htm">Defence file <i class="material-icons">open_in_new</i></a>
+                            </div>
+                                            </div>
+                </div>
+            
+                        <div class="card text-bg-primary">
+                <div class="card-body">
+                                            <h3>Promotor</h3>
+                        <div class="ms-2">
+                                                            <div >
+                                    <div class="d-flex flex-row lh-12">
+    <div class="me-2">
+        <span>
+            <i class="material-icons text-tertiary fs-15">account_circle</i>
+        </span>
+    </div>
+    <div>
+        <div>
+                                                <a style="text-decoration: none;"
+                       href="https://www.kuleuven.be/wieiswie/en/person/U0144904">
+                        Detry Renaud
+                    </a>
+                    <a class="btn btn-outline-secondary btn-sm px-2 ms-1" title="view in Who's Who"
+                       href="https://www.kuleuven.be/wieiswie/en/person/U0144904">
+                        <i class="material-icons">person</i>
+                    </a>
+                            
+                            <a class="btn btn-outline-secondary btn-sm px-2" title="view research projects"
+                   href="https://research.kuleuven.be/portal/en/user/U0144904">
+                    <i class="material-icons">content_paste</i>
+                </a>
+                    </div>
+        <div>
+                                                <a class="fs-08"
+                       href="https://research.kuleuven.be/portal/en/unit/50000519">Processing Speech and Images (PSI), Leuven (Arenberg)</a>
+                                    </div>
+    </div>
+</div>
+                                </div>
+                                                            <div class="mt-4" >
+                                    <div class="d-flex flex-row lh-12">
+    <div class="me-2">
+        <span>
+            <i class="material-icons text-tertiary fs-15">account_circle</i>
+        </span>
+    </div>
+    <div>
+        <div>
+                                                <span>De Vleeschouwer Christophe</span>
+                            
+                    </div>
+        <div>
+                                                <span class="fs-08">UC Louvain</span>
+                                    </div>
+    </div>
+</div>
+                                </div>
+                                                    </div>
+                                                                            </div>
+            </div>
+            
+                    </div>
+    </div>
+
+    <div id="key_area" class="row">
+        <div class="col-md-12">
+                    </div>
+    </div>
+
+</div>
+
+            </div>
+    </main>
+
+            <div class="global-footer text-bg-light py-1">
+  <div class="container">
+    <footer class="align-items-center py-2">
+      <div class="d-flex align-items-left">
+        <a
+          href="https://www.kuleuven.be/english/kuleuven/"
+          aria-label="Visit the KU Leuven homepage"
+        >
+          <img
+            class="logo"
+            alt="KU Leuven Logo"
+            src="https://stijl.kuleuven.be/releases/latest/img/svg/logo.svg"
+            width="107"
+            height="38"
+          />
+        </a>
+      </div>
+      <ul class="legal justify-content-start list-unstyled mb-0">
+        <li>
+          <a href="https://www.kuleuven.be/kuleuven/disclaimer.html"
+            >Disclaimer</a
+          >
+        </li>
+        <li>
+          <a href="https://admin.kuleuven.be/icts/english/cookiepolicy/"
+            >Cookie Settings</a
+          >
+        </li>
+        <li>
+          <a href="https://admin.kuleuven.be/privacy/en/">Privacy Policy</a>
+        </li>
+        <li>
+          <a
+            href="https://www.kuleuven.be/personeel/jobsite/en?source=CorporateFooter"
+            >Jobs</a
+          >
+        </li>
+      </ul>
+
+      <div class="d-flex share">
+        <span>Follow KU&nbsp;Leuven on</span>
+        <ul class="nav justify-content-end list-unstyled d-flex">
+          <li>
+            <a
+              href="https://www.facebook.com/KULeuven/"
+              aria-label="Bezoek de KU Leuven Facebook pagina"
+              title="Facebook"
+            >
+              <i class="bi-facebook" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://instagram.com/kuleuven/"
+              aria-label="Bezoek de KU Leuven Instagram pagina"
+              title="Instagram"
+            >
+              <i class="bi-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/school/ku_leuven"
+              aria-label="Bezoek de KU Leuven LinkedIn pagina"
+              title="LinkedIn"
+            >
+              <i class="bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.youtube.com/user/kuleuven/"
+              aria-label="Bezoek de KU Leuven Youtube pagina"
+              title="Youtube"
+            >
+              <i class="bi-youtube"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+</div>
+
+    
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas-kuleuven-en" aria-labelledby="kuleuvenFlyoutNl">
+  <div class="offcanvas-header p-5">
+    <h5 class="offcanvas-title" id="kuleuvenFlyoutNl">KU Leuven</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Sluit navigatie"></button>
+  </div>
+  <nav class="offcanvas-body px-5">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-lg-none">
+                <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="research project"&60=[&quot;Recent&quot;]'>
+                Projects            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="infrastructure"'>
+                Infrastructure            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link"
+               href='https://research.kuleuven.be/en/researchportal?27="research unit"'>
+                Research units            </a>
+        </li>
+                    <li class="nav-item">
+                <a class="nav-link" href="https://research.kuleuven.be/en/portal/about-researchportal" target="_blank">
+                    More information                </a>
+            </li>
+          </ul>
+    <hr>
+<div class="homelink">
+    <a href="https://www.kuleuven.be/kuleuven">To homepage kuleuven.be</a>
+</div>
+</nav>
+</div>
+            <script type="module" src="https://stijl.kuleuven.be/bootstrap5/branches/master/js/main.js"></script>
+    
+    <script src="https://research.kuleuven.be/portal/vendor/fiitemplate-bs5/js/fii-theme.js"></script>
+    </body>
+</html>
+
+
+
+
+
+

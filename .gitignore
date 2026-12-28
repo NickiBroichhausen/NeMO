@@ -5,5 +5,10 @@ __pycache__/
 dist/
 build/
 *.egg-info
-out/
+*.png
+*.csv
+*.json
+*.txt
+*.npz
 checkpoints/checkpoint.pth
+Spe3r/

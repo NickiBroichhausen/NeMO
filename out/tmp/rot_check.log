@@ -1,0 +1,169 @@
+satellites: ['acrimsat_final', 'apollo_soyuz_carbajal', 'aqua', 'aquarius_dep', 'aquarius_ud', 'aura_v002', 'bepi_mpo', 'bepi_mtm', 'calipso_v016_trip', 'cassini_66', 'chandra_v09', 'cheops', 'clementine_v01', 'cloudsat_v19', 'cygnss_solo_39', 'dawn_19', 'deep_space_1_11', 'double_star', 'eo-1_final', 'galileo_actual_05', 'giotto', 'grace_v011', 'herschel', 'hst', 'icesat_v015_uv_final', 'integral', 'jason-1_final', 'juice', 'juno', 'kepler_v009', 'loral-1300com-main', 'lro_35', 'magellan_16', 'mars_global_surveyor', 'mars_odyssey', 'maven', 'messenger', 'mro_13', 'near_07', 'npp_16', 'ostm_jason-2', 'parkersolarprobe', 'philae', 'pioneer', 'planck', 'proba_2', 'proba_3_csc', 'proba_3_osc', 'quikscat_v006', 'rosetta', 'smart_1', 'soho', 'solar_orbiter', 'sorce_vfinal', 'stardust_35', 'tdrs', 'terra_vfinal', 'tess', 'tgo_edm', 'themis', 'trmm_vfinal', 'venus_express', 'voyager_17', 'xmm_newton']
+Using cache found in /home/nicki/code/NeMO/.cache/torch/hub/facebookresearch_dinov2_main
+DONE LOADING CHECKPOINT
+device: cuda:0 | all 511 weights loaded from the checkpoint
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] acrimsat_final: 8/10 poses, median rot err 75.8 deg, scale 1.412 m/unit, alignment images agreeing 2/24, 9s
+[ref8_rgb_thr0.1_rp6_inl0.3] apollo_soyuz_carbajal: 10/10 poses, median rot err 165.8 deg, scale 1.589 m/unit, alignment images agreeing 13/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] aqua: 10/10 poses, median rot err 10.7 deg, scale 1.514 m/unit, alignment images agreeing 19/24, 9s
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] aquarius_dep: 8/10 poses, median rot err 9.5 deg, scale 1.476 m/unit, alignment images agreeing 17/24, 5s
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] aquarius_ud: 10/10 poses, median rot err 72.0 deg, scale 1.452 m/unit, alignment images agreeing 11/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] aura_v002: 10/10 poses, median rot err 14.5 deg, scale 1.667 m/unit, alignment images agreeing 16/24, 9s
+[ref8_rgb_thr0.1_rp6_inl0.3] bepi_mpo: 10/10 poses, median rot err 7.8 deg, scale 1.015 m/unit, alignment images agreeing 23/24, 6s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] bepi_mtm: 10/10 poses, median rot err 122.2 deg, scale 0.882 m/unit, alignment images agreeing 2/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] calipso_v016_trip: 10/10 poses, median rot err 30.7 deg, scale 1.526 m/unit, alignment images agreeing 8/24, 7s
+[ref8_rgb_thr0.1_rp6_inl0.3] cassini_66: 10/10 poses, median rot err 10.3 deg, scale 1.038 m/unit, alignment images agreeing 21/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] chandra_v09: 10/10 poses, median rot err 7.7 deg, scale 1.304 m/unit, alignment images agreeing 22/24, 5s
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] cheops: 10/10 poses, median rot err 5.3 deg, scale 1.377 m/unit, alignment images agreeing 21/24, 6s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] clementine_v01: 9/10 poses, median rot err 6.2 deg, scale 1.546 m/unit, alignment images agreeing 19/24, 5s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] cloudsat_v19: 10/10 poses, median rot err 5.4 deg, scale 1.591 m/unit, alignment images agreeing 19/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] cygnss_solo_39: 10/10 poses, median rot err 158.3 deg, scale 1.537 m/unit, alignment images agreeing 16/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] dawn_19: 10/10 poses, median rot err 141.6 deg, scale 1.510 m/unit, alignment images agreeing 3/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] deep_space_1_11: 10/10 poses, median rot err 48.9 deg, scale 1.786 m/unit, alignment images agreeing 6/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] double_star: 10/10 poses, median rot err 159.1 deg, scale 0.506 m/unit, alignment images agreeing 10/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] eo-1_final: 10/10 poses, median rot err 10.9 deg, scale 1.635 m/unit, alignment images agreeing 21/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] galileo_actual_05: 10/10 poses, median rot err 31.8 deg, scale 1.060 m/unit, alignment images agreeing 15/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] giotto: 10/10 poses, median rot err 20.8 deg, scale 1.360 m/unit, alignment images agreeing 8/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] grace_v011: 10/10 poses, median rot err 10.2 deg, scale 1.647 m/unit, alignment images agreeing 19/24, 4s
+Error in PnP for image 0: OpenCV(5.1.0) /io/opencv/modules/geometry/src/sqpnp.cpp:236: error: (-215:Assertion failed) point_coordinate_variance >= POINT_VARIANCE_THRESHOLD in function 'computeOmega'
+
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] herschel: 10/10 poses, median rot err 8.9 deg, scale 1.427 m/unit, alignment images agreeing 19/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] hst: 10/10 poses, median rot err 8.9 deg, scale 1.603 m/unit, alignment images agreeing 20/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] icesat_v015_uv_final: 10/10 poses, median rot err 4.9 deg, scale 1.496 m/unit, alignment images agreeing 24/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] integral: 10/10 poses, median rot err 26.5 deg, scale 1.499 m/unit, alignment images agreeing 18/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] jason-1_final: 10/10 poses, median rot err 28.5 deg, scale 1.515 m/unit, alignment images agreeing 17/24, 8s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] juice: 10/10 poses, median rot err 135.6 deg, scale 1.633 m/unit, alignment images agreeing 3/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] juno: 10/10 poses, median rot err 11.9 deg, scale 1.530 m/unit, alignment images agreeing 13/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] kepler_v009: 10/10 poses, median rot err 5.2 deg, scale 1.498 m/unit, alignment images agreeing 23/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] loral-1300com-main: 10/10 poses, median rot err 174.1 deg, scale 1.333 m/unit, alignment images agreeing 6/24, 6s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] lro_35: 9/10 poses, median rot err 12.8 deg, scale 1.772 m/unit, alignment images agreeing 21/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] magellan_16: 10/10 poses, median rot err 10.4 deg, scale 1.115 m/unit, alignment images agreeing 15/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] mars_global_surveyor: 10/10 poses, median rot err 34.8 deg, scale 0.706 m/unit, alignment images agreeing 11/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] mars_odyssey: 10/10 poses, median rot err 11.7 deg, scale 0.983 m/unit, alignment images agreeing 20/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] maven: 10/10 poses, median rot err 8.1 deg, scale 1.215 m/unit, alignment images agreeing 19/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] messenger: 10/10 poses, median rot err 25.9 deg, scale 1.540 m/unit, alignment images agreeing 12/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] mro_13: 10/10 poses, median rot err 6.8 deg, scale 1.475 m/unit, alignment images agreeing 23/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] near_07: 10/10 poses, median rot err 53.5 deg, scale 1.543 m/unit, alignment images agreeing 3/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] npp_16: 10/10 poses, median rot err 10.4 deg, scale 1.531 m/unit, alignment images agreeing 21/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] ostm_jason-2: 10/10 poses, median rot err 15.2 deg, scale 1.492 m/unit, alignment images agreeing 17/24, 7s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] parkersolarprobe: 9/10 poses, median rot err 20.8 deg, scale 1.061 m/unit, alignment images agreeing 11/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] philae: 10/10 poses, median rot err 8.9 deg, scale 1.330 m/unit, alignment images agreeing 19/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] pioneer: 10/10 poses, median rot err 82.7 deg, scale 0.925 m/unit, alignment images agreeing 7/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] planck: 10/10 poses, median rot err 54.9 deg, scale 1.706 m/unit, alignment images agreeing 9/24, 8s
+[ref8_rgb_thr0.1_rp6_inl0.3] proba_2: 10/10 poses, median rot err 3.3 deg, scale 1.315 m/unit, alignment images agreeing 22/24, 6s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] proba_3_csc: 10/10 poses, median rot err 4.3 deg, scale 1.182 m/unit, alignment images agreeing 23/24, 7s
+[ref8_rgb_thr0.1_rp6_inl0.3] proba_3_osc: 10/10 poses, median rot err 6.2 deg, scale 1.596 m/unit, alignment images agreeing 22/24, 8s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] quikscat_v006: 9/10 poses, median rot err 11.2 deg, scale 1.623 m/unit, alignment images agreeing 17/24, 8s
+Failed to run PnP for image 0
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] rosetta: 9/10 poses, median rot err 103.4 deg, scale 1.226 m/unit, alignment images agreeing 1/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] smart_1: 10/10 poses, median rot err 166.4 deg, scale 0.801 m/unit, alignment images agreeing 1/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] soho: 10/10 poses, median rot err 111.0 deg, scale 1.492 m/unit, alignment images agreeing 11/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] solar_orbiter: 10/10 poses, median rot err 21.9 deg, scale 1.071 m/unit, alignment images agreeing 11/24, 4s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] sorce_vfinal: 10/10 poses, median rot err 119.6 deg, scale 1.840 m/unit, alignment images agreeing 4/24, 11s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] stardust_35: 10/10 poses, median rot err 3.5 deg, scale 1.551 m/unit, alignment images agreeing 21/24, 5s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] tdrs: 10/10 poses, median rot err 18.4 deg, scale 1.378 m/unit, alignment images agreeing 11/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] terra_vfinal: 10/10 poses, median rot err 11.2 deg, scale 1.455 m/unit, alignment images agreeing 20/24, 9s
+Failed to run PnP for image 0
+[ref8_rgb_thr0.1_rp6_inl0.3] tess: 10/10 poses, median rot err 12.8 deg, scale 1.486 m/unit, alignment images agreeing 19/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] tgo_edm: 10/10 poses, median rot err 20.7 deg, scale 1.298 m/unit, alignment images agreeing 18/24, 5s
+[ref8_rgb_thr0.1_rp6_inl0.3] themis: 10/10 poses, median rot err 159.5 deg, scale 0.693 m/unit, alignment images agreeing 2/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] trmm_vfinal: 10/10 poses, median rot err 17.4 deg, scale 1.453 m/unit, alignment images agreeing 16/24, 6s
+[ref8_rgb_thr0.1_rp6_inl0.3] venus_express: 10/10 poses, median rot err 14.5 deg, scale 1.034 m/unit, alignment images agreeing 21/24, 9s
+[ref8_rgb_thr0.1_rp6_inl0.3] voyager_17: 10/10 poses, median rot err 17.2 deg, scale 0.511 m/unit, alignment images agreeing 10/24, 4s
+[ref8_rgb_thr0.1_rp6_inl0.3] xmm_newton: 10/10 poses, median rot err 13.7 deg, scale 1.450 m/unit, alignment images agreeing 16/24, 5s
+
+variant | satellite | ok/n | rot med | <5deg% | <10deg% | <30deg% | trans med m | const m | IoU(rot) med | IoU(rot)>0.7 % | origin err m | PnP px on object
+ref8_rgb_thr0.1_rp6_inl0.3 | acrimsat_final | 8/10 | 75.8 | 0 | 0 | 0 | 3.912 | 0.303 | 0.47 | 0 | 4.293 | 0.93
+ref8_rgb_thr0.1_rp6_inl0.3 | apollo_soyuz_carbajal | 10/10 | 165.8 | 0 | 10 | 10 | 0.341 | 0.288 | 0.79 | 90 | 0.311 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | aqua | 10/10 | 10.7 | 20 | 40 | 100 | 0.528 | 0.294 | 0.79 | 90 | 0.545 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | aquarius_dep | 8/10 | 9.5 | 0 | 50 | 70 | 0.296 | 0.267 | 0.62 | 10 | 0.294 | 0.88
+ref8_rgb_thr0.1_rp6_inl0.3 | aquarius_ud | 10/10 | 72.0 | 0 | 20 | 30 | 0.608 | 0.285 | 0.65 | 30 | 0.615 | 0.89
+ref8_rgb_thr0.1_rp6_inl0.3 | aura_v002 | 10/10 | 14.5 | 0 | 10 | 80 | 0.563 | 0.289 | 0.71 | 50 | 0.557 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | bepi_mpo | 10/10 | 7.8 | 20 | 70 | 100 | 0.116 | 0.317 | 0.78 | 90 | 0.121 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | bepi_mtm | 10/10 | 122.2 | 0 | 0 | 10 | 2.760 | 0.286 | 0.15 | 0 | 7.019 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | calipso_v016_trip | 10/10 | 30.7 | 20 | 30 | 50 | 1.627 | 0.241 | 0.66 | 30 | 1.460 | 0.96
+ref8_rgb_thr0.1_rp6_inl0.3 | cassini_66 | 10/10 | 10.3 | 20 | 50 | 90 | 0.244 | 0.317 | 0.77 | 80 | 0.234 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | chandra_v09 | 10/10 | 7.7 | 20 | 80 | 100 | 0.125 | 0.248 | 0.80 | 80 | 0.118 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | cheops | 10/10 | 5.3 | 50 | 90 | 100 | 0.072 | 0.303 | 0.48 | 0 | 0.073 | 0.56
+ref8_rgb_thr0.1_rp6_inl0.3 | clementine_v01 | 9/10 | 6.2 | 40 | 70 | 70 | 0.315 | 0.303 | 0.80 | 80 | 0.317 | 0.96
+ref8_rgb_thr0.1_rp6_inl0.3 | cloudsat_v19 | 10/10 | 5.4 | 30 | 90 | 100 | 0.168 | 0.362 | 0.84 | 90 | 0.167 | 0.94
+ref8_rgb_thr0.1_rp6_inl0.3 | cygnss_solo_39 | 10/10 | 158.3 | 20 | 40 | 40 | 0.635 | 0.262 | 0.83 | 70 | 0.629 | 0.94
+ref8_rgb_thr0.1_rp6_inl0.3 | dawn_19 | 10/10 | 141.6 | 0 | 0 | 0 | 2.656 | 0.288 | 0.53 | 20 | 2.796 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | deep_space_1_11 | 10/10 | 48.9 | 10 | 10 | 40 | 2.219 | 0.342 | 0.58 | 20 | 2.077 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | double_star | 10/10 | 159.1 | 0 | 20 | 30 | 0.530 | 0.297 | 0.78 | 70 | 0.459 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | eo-1_final | 10/10 | 10.9 | 0 | 40 | 100 | 0.243 | 0.290 | 0.83 | 100 | 0.274 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | galileo_actual_05 | 10/10 | 31.8 | 0 | 0 | 50 | 0.324 | 0.248 | 0.59 | 10 | 0.320 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | giotto | 10/10 | 20.8 | 20 | 20 | 70 | 0.203 | 0.303 | 0.66 | 10 | 0.232 | 0.81
+ref8_rgb_thr0.1_rp6_inl0.3 | grace_v011 | 10/10 | 10.2 | 10 | 50 | 70 | 0.221 | 0.303 | 0.47 | 0 | 0.218 | 0.66
+ref8_rgb_thr0.1_rp6_inl0.3 | herschel | 10/10 | 8.9 | 20 | 60 | 90 | 0.095 | 0.250 | 0.71 | 60 | 0.103 | 0.82
+ref8_rgb_thr0.1_rp6_inl0.3 | hst | 10/10 | 8.9 | 20 | 50 | 80 | 0.130 | 0.303 | 0.50 | 0 | 0.151 | 0.54
+ref8_rgb_thr0.1_rp6_inl0.3 | icesat_v015_uv_final | 10/10 | 4.9 | 50 | 80 | 80 | 0.097 | 0.303 | 0.89 | 80 | 0.073 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | integral | 10/10 | 26.5 | 20 | 40 | 50 | 0.710 | 0.285 | 0.73 | 50 | 0.747 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | jason-1_final | 10/10 | 28.5 | 0 | 20 | 50 | 1.143 | 0.274 | 0.64 | 50 | 1.118 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | juice | 10/10 | 135.6 | 0 | 0 | 10 | 2.850 | 0.303 | 0.22 | 0 | 2.795 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | juno | 10/10 | 11.9 | 10 | 40 | 80 | 0.388 | 0.286 | 0.57 | 20 | 0.406 | 0.96
+ref8_rgb_thr0.1_rp6_inl0.3 | kepler_v009 | 10/10 | 5.2 | 50 | 80 | 100 | 0.202 | 0.309 | 0.74 | 100 | 0.197 | 0.87
+ref8_rgb_thr0.1_rp6_inl0.3 | loral-1300com-main | 10/10 | 174.1 | 0 | 0 | 20 | 1.237 | 0.286 | 0.58 | 20 | 1.212 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | lro_35 | 9/10 | 12.8 | 10 | 30 | 80 | 0.447 | 0.286 | 0.59 | 20 | 0.414 | 0.83
+ref8_rgb_thr0.1_rp6_inl0.3 | magellan_16 | 10/10 | 10.4 | 30 | 50 | 90 | 0.409 | 0.303 | 0.66 | 40 | 0.395 | 0.91
+ref8_rgb_thr0.1_rp6_inl0.3 | mars_global_surveyor | 10/10 | 34.8 | 0 | 10 | 40 | 1.684 | 0.263 | 0.38 | 10 | 1.916 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | mars_odyssey | 10/10 | 11.7 | 10 | 50 | 90 | 0.209 | 0.287 | 0.68 | 40 | 0.204 | 0.96
+ref8_rgb_thr0.1_rp6_inl0.3 | maven | 10/10 | 8.1 | 40 | 60 | 100 | 0.173 | 0.304 | 0.79 | 80 | 0.177 | 1.00
+ref8_rgb_thr0.1_rp6_inl0.3 | messenger | 10/10 | 25.9 | 10 | 40 | 50 | 0.336 | 0.237 | 0.73 | 60 | 0.328 | 0.95
+ref8_rgb_thr0.1_rp6_inl0.3 | mro_13 | 10/10 | 6.8 | 40 | 80 | 90 | 0.133 | 0.302 | 0.84 | 80 | 0.128 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | near_07 | 10/10 | 53.5 | 0 | 0 | 20 | 1.629 | 0.304 | 0.40 | 0 | 1.660 | 0.91
+ref8_rgb_thr0.1_rp6_inl0.3 | npp_16 | 10/10 | 10.4 | 20 | 50 | 100 | 0.346 | 0.279 | 0.64 | 40 | 0.350 | 0.83
+ref8_rgb_thr0.1_rp6_inl0.3 | ostm_jason-2 | 10/10 | 15.2 | 10 | 30 | 70 | 0.330 | 0.320 | 0.69 | 50 | 0.319 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | parkersolarprobe | 9/10 | 20.8 | 30 | 40 | 80 | 0.334 | 0.297 | 0.75 | 80 | 0.334 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | philae | 10/10 | 8.9 | 20 | 60 | 90 | 0.129 | 0.286 | 0.69 | 40 | 0.121 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | pioneer | 10/10 | 82.7 | 10 | 20 | 30 | 0.841 | 0.240 | 0.61 | 20 | 0.796 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | planck | 10/10 | 54.9 | 0 | 20 | 40 | 0.304 | 0.275 | 0.62 | 0 | 0.400 | 0.73
+ref8_rgb_thr0.1_rp6_inl0.3 | proba_2 | 10/10 | 3.3 | 70 | 100 | 100 | 0.119 | 0.310 | 0.91 | 100 | 0.119 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | proba_3_csc | 10/10 | 4.3 | 50 | 90 | 90 | 0.226 | 0.297 | 0.91 | 90 | 0.226 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | proba_3_osc | 10/10 | 6.2 | 30 | 70 | 100 | 0.146 | 0.249 | 0.66 | 40 | 0.149 | 0.79
+ref8_rgb_thr0.1_rp6_inl0.3 | quikscat_v006 | 9/10 | 11.2 | 10 | 40 | 70 | 0.282 | 0.303 | 0.83 | 70 | 0.232 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | rosetta | 9/10 | 103.4 | 0 | 0 | 0 | 3.562 | 0.237 | 0.23 | 0 | 3.564 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | smart_1 | 10/10 | 166.4 | 0 | 0 | 0 | 4.648 | 0.287 | 0.24 | 0 | 4.603 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | soho | 10/10 | 111.0 | 0 | 10 | 40 | 0.424 | 0.332 | 0.80 | 80 | 0.396 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | solar_orbiter | 10/10 | 21.9 | 10 | 10 | 60 | 0.367 | 0.252 | 0.56 | 10 | 0.372 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | sorce_vfinal | 10/10 | 119.6 | 0 | 0 | 10 | 1.202 | 0.388 | 0.50 | 20 | 0.981 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | stardust_35 | 10/10 | 3.5 | 90 | 90 | 100 | 0.092 | 0.240 | 0.85 | 100 | 0.092 | 0.95
+ref8_rgb_thr0.1_rp6_inl0.3 | tdrs | 10/10 | 18.4 | 0 | 20 | 60 | 0.327 | 0.237 | 0.66 | 40 | 0.311 | 0.95
+ref8_rgb_thr0.1_rp6_inl0.3 | terra_vfinal | 10/10 | 11.2 | 10 | 40 | 100 | 0.276 | 0.251 | 0.84 | 90 | 0.274 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | tess | 10/10 | 12.8 | 30 | 40 | 80 | 0.185 | 0.271 | 0.83 | 60 | 0.181 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | tgo_edm | 10/10 | 20.7 | 10 | 30 | 60 | 0.370 | 0.287 | 0.73 | 70 | 0.368 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | themis | 10/10 | 159.5 | 0 | 0 | 0 | 1.337 | 0.273 | 0.29 | 0 | 1.897 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | trmm_vfinal | 10/10 | 17.4 | 0 | 30 | 70 | 0.316 | 0.274 | 0.69 | 50 | 0.313 | 0.99
+ref8_rgb_thr0.1_rp6_inl0.3 | venus_express | 10/10 | 14.5 | 0 | 40 | 80 | 0.754 | 0.302 | 0.76 | 70 | 0.775 | 0.98
+ref8_rgb_thr0.1_rp6_inl0.3 | voyager_17 | 10/10 | 17.2 | 20 | 30 | 70 | 0.431 | 0.286 | 0.55 | 20 | 0.430 | 1.00
+ref8_rgb_thr0.1_rp6_inl0.3 | xmm_newton | 10/10 | 13.7 | 0 | 40 | 90 | 0.261 | 0.296 | 0.72 | 60 | 0.224 | 0.97
+ref8_rgb_thr0.1_rp6_inl0.3 | ALL (pooled) | 631/640 | 15.4 | 16 | 37 | 63 | 0.352 | 0.291 | 0.68 | 46 | 0.357 | 0.97
+
+Translation is after oracle alignment of the NeMO frame/scale with the reference-image labels.
+Written: out/rot_check/summary.csv
